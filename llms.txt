@@ -18,7 +18,7 @@ Coaster is not out yet. The download will be on the website when it is ready.
 
 ## Privacy
 
-Coaster needs the Accessibility permission, to notice the key you hold and to bring the window you choose to the front. What you type in other apps is never saved or sent. Settings are one readable file on the Mac. There is no account, and Coaster itself only goes online for its own updates.
+Coaster needs the Accessibility permission, to notice the key you hold and to bring the window you choose to the front. What you type in other apps is never saved or sent. Coaster goes online for its own updates. After a crash it also sends a report (where in its code, and the versions of Coaster, macOS and the Mac), which can be turned off in the settings. Settings are one readable file on the Mac. There is no account.
 
 ## Links
 
