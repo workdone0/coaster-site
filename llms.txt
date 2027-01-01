@@ -1,14 +1,14 @@
 # Coaster
 
-> Hold and go. Coaster is an app switcher and launcher for Mac, for macOS 14 or later, on Apple silicon and Intel. Hold Option, and your open apps are in a ring around the cursor. Flick toward one, let go, and you’re in it. It is also called a radial menu or a pie menu.
+> Coaster is an app switcher and launcher for Mac, for macOS 14 or later, on Apple silicon and Intel. Hold Option, and your open apps appear in a ring around the cursor. Move toward one, let go, and you’re in it. A menu like this is also called a radial menu or a pie menu.
 
-Coaster was made because of three things on the Mac: Mission Control (the swipe up with three fingers) shows every window at once, small and never quite in the same place, so you have to look for the one you want; the Dock is a trip to the edge of the screen and back; and the Dock takes up space all day. The idea comes from Omarchy, a Linux where everything is a key away.
+Coaster was made because of three things on the Mac: Mission Control (the swipe up with three fingers) shows every window at once, small and never quite in the same place, so you have to look for the one you want; the Dock is a trip to the edge of the screen and back; and the Dock takes up space all day. The idea comes from Omarchy, a Linux where everything is one key away.
 
 Coaster is not out yet. The download will be on the website when it is ready.
 
 ## What it does
 
-- **Switch apps:** hold Option (or control, fn, the right command key) and the open apps are around the cursor. Flick toward one, or press its letter or the arrow keys, and let go. Every app keeps its spot, unlike in Command-Tab, which puts the app used last in front.
+- **Switch apps:** hold Option (or control, fn, the right command key) and the open apps are around the cursor. Move toward one, or press its letter or the arrow keys, and let go. Every app keeps its spot, unlike in Command-Tab, which puts the app used last in front.
 - **Windows:** an app with several windows lists them next to the ring, on every desktop. The window you are in comes last.
 - **Quit apps:** with the × on an app, or delete. The ring stays open for the next one.
 - **Launcher:** Option and space. Finds apps, windows, quick actions and pages of System Settings, does sums, converts units and has every emoji.
